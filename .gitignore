@@ -1,0 +1,9 @@
+data/
+mlruns/
+plots/
+__pycache__/
+*.pyc
+.env
+*.egg-info/
+dist/
+.DS_Store
